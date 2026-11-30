@@ -24,7 +24,7 @@ spec:
         - name: frontend
           # Public GHCR image built by tyler180/dynasty-ff-frontend on every push to main.
           # NEXT_PUBLIC_* settings (OIDC issuer, client ID, API URL, league) are baked in at build time.
-          image: ghcr.io/tyler180/dynasty-ff-frontend@sha256:1c8cdbcb2d8ee8343d2769dd16f89c4835be1cda9efb3dc55613c2889e034d32
+          image: ghcr.io/tyler180/dynasty-ff-frontend@sha256:50f6073d874149f60fc7adc1a56c169df14e46699ac68ff2c149a08302e2f451
           ports:
             - name: http
               containerPort: 3000
