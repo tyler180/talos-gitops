@@ -13,3 +13,4 @@ kubeconfig.*
 *.tfstate
 *.tfstate.*
 .terraform/
+.DS_Store
