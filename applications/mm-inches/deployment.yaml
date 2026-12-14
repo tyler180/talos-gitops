@@ -21,7 +21,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: mm-inches
-          image: tyler180/mm-inches:v0.1.5@sha256:042be275b7e96e1dcb22273b480d40baef69846a8615b7b74d259768d5c6a65e
+          image: tyler180/mm-inches:v0.1.6@sha256:65ed2b163e2cdd8ea3279cace8668eff429555e484ca2257582c48ef1353e381
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
