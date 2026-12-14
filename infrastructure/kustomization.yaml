@@ -14,6 +14,7 @@ resources:
   - networking/envoy-gateway/config-application.yaml
   - applications/whoami.yaml
   - applications/mm-inches.yaml
+  - applications/weight.yaml
   - applications/authentik-config.yaml
   - applications/authentik.yaml
   - cert-manager/application.yaml
