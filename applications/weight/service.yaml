@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: weight
+  namespace: unit-conversions
+  labels:
+    app.kubernetes.io/name: weight
+spec:
+  selector:
+    app.kubernetes.io/name: weight
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
