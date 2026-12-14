@@ -21,7 +21,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: weight
-          image: tyler180/weight:v0.1.0
+          image: tyler180/weight:v0.1.0@sha256:4b37db8193d24fbbf07a2c49a9d6a6c01a02bdbe23c3ae08a0ebb5e817f2067c
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
